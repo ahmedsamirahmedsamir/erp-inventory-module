@@ -1,4 +1,3 @@
-import React from 'react'
 import { Package, AlertTriangle } from 'lucide-react'
 
 interface OverviewTabProps {

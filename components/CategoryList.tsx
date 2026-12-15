@@ -1,10 +1,8 @@
-import React from 'react'
-import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
+import { useQuery } from '@tanstack/react-query'
 import { Plus, Folder } from 'lucide-react'
-import { 
-  api, DataTable, LoadingSpinner, ActionButtons, EmptyState 
+import {
+    api, DataTable, LoadingSpinner, ActionButtons, EmptyState
 } from '@erp-modules/shared'
-import toast from 'react-hot-toast'
 
 interface Category {
   id: string
@@ -16,7 +14,6 @@ interface Category {
 }
 
 export function CategoryList() {
-  const queryClient = useQueryClient()
 
   const { data: categories, isLoading } = useQuery({
     queryKey: ['categories'],

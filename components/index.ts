@@ -2,7 +2,7 @@
 export { default as InventoryMain } from './InventoryMain'
 
 // Individual components
-export { AdvancedInventoryManagement as InventoryDashboard } from './InventoryDashboard'
+export { default as InventoryDashboard } from './InventoryDashboard'
 export { ProductList } from './ProductList'
 export { ProductForm } from './ProductForm'
 export { ProductDetail } from './ProductDetail'

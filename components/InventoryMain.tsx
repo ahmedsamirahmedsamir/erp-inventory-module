@@ -1,10 +1,9 @@
-import React from 'react'
-import { 
-  BarChart3, Package, Folder, Warehouse, 
-  Archive, ArrowRight, RefreshCw, Hash, Tag 
+import {
+    BarChart3, Package, Folder, Warehouse,
+    Archive, ArrowRight, RefreshCw, Hash, Tag
 } from 'lucide-react'
 import { TabContainer } from '@erp-modules/shared'
-import { InventoryDashboard } from './InventoryDashboard'
+import InventoryDashboard from './InventoryDashboard'
 import { ProductList } from './ProductList'
 import { CategoryList } from './CategoryList'
 import { WarehouseList } from './WarehouseList'

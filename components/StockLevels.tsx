@@ -1,6 +1,6 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { Package, AlertTriangle, TrendingDown, TrendingUp } from 'lucide-react'
+import { AlertTriangle, TrendingDown } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, FilterBar } from '@erp-modules/shared'
 
 interface StockLevel {

@@ -1,6 +1,5 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { Package, DollarSign, Archive, BarChart3, MapPin } from 'lucide-react'
+import { DollarSign, Archive } from 'lucide-react'
 import { api, LoadingSpinner, StatusBadge } from '@erp-modules/shared'
 
 interface ProductDetail {

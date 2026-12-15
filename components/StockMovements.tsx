@@ -1,7 +1,6 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ArrowRight, TrendingUp, TrendingDown, RefreshCw } from 'lucide-react'
-import { api, DataTable, LoadingSpinner, StatusBadge } from '@erp-modules/shared'
+import { api, DataTable, LoadingSpinner } from '@erp-modules/shared'
 
 interface StockMovement {
   id: string
