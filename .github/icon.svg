@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">A folded carton with a gold packing strip</title>
+  <defs>
+    <linearGradient id="sky" x2=".74" y2="1">
+      <stop stop-color="#173f82"/><stop offset="1" stop-color="#0c1639"/>
+    </linearGradient>
+    <linearGradient id="a" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#7fe5ff"/><stop offset="1" stop-color="#4892ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#sky)" stroke="#7fe5ff" stroke-width="2" stroke-opacity=".5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 42V33Q13 13 34 13H55M73 115H94Q115 115 115 94V85" fill="none" stroke="#7fe5ff" stroke-width="2" opacity=".25"/>
+    <path d="M23 43L64 22L105 43V87L64 108L23 87Z" fill="url(#a)"/><path d="M64 65L105 43V87L64 108Z" fill="#173f82" stroke="#7fe5ff" stroke-width="3"/><path d="M23 43L64 22L105 43L64 65Z" fill="#f7fcff" stroke="#0c1639" stroke-width="3"/><path d="M43 33L55 27L96 48V67L84 74V55Z" fill="#ffbc53"/><path d="M34 77L47 84" fill="none" stroke="#0c1639" stroke-width="5"/><g transform="translate(99 24) scale(0.7)"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z" fill="#ffbc53"/></g>
+  </g>
+</svg>
