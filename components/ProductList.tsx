@@ -1,6 +1,7 @@
-import React, { useState } from 'react'
+import { ProductForm } from './ProductForm'
+import { useState } from 'react'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
-import { Plus, Search, Filter, Package, Edit, Trash2, Eye } from 'lucide-react'
+import { Plus, Search, Filter, Package, Edit, Trash2 } from 'lucide-react'
 import { DataTable, api } from '@erp-modules/shared'
 
 interface Product {
@@ -13,7 +14,7 @@ interface Product {
   cost: number
   stock_quantity: number
   min_stock_level: number
-  status: string
+  status: 'active' | 'inactive'
   created_at: string
   updated_at: string
 }

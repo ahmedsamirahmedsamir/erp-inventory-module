@@ -1,9 +1,8 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Plus, Warehouse, MapPin } from 'lucide-react'
-import { 
-  api, DataTable, LoadingSpinner, StatusBadge, 
-  ActionButtons, EmptyState 
+import {
+    api, DataTable, LoadingSpinner, StatusBadge,
+    ActionButtons, EmptyState
 } from '@erp-modules/shared'
 
 interface Warehouse {
